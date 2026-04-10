@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%" />
+  <img src="Banner 1.png" width="100%" />
 </p>
 
 # Hi 👋 I'm Annamalai
