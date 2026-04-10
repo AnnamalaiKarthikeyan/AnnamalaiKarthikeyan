@@ -2,7 +2,6 @@
   <img src="Banner 1.png" width="100%" />
 </p>
 
-# Hi 👋 I'm Annamalai
+# Hi 👋 I'm Annamalai Karthikeyan
 
-💻 ESP32 | IoT Developer  
-🚀 Building smart systems
+
